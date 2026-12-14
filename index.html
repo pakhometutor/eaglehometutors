@@ -3,156 +3,308 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eagle Home Tutors | Coming Soon</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%);
-      color: #e2e8f0;
-      overflow: hidden;
-      position: relative;
-    }
-
-    /* Subtle animated background particles */
-    body::before {
-      content: '';
-      position: absolute;
-      width: 200%;
-      height: 200%;
-      top: -50%;
-      left: -50%;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 1px, transparent 1px);
-      background-size: 40px 40px;
-      animation: drift 60s linear infinite;
-      pointer-events: none;
-    }
-
-    @keyframes drift {
-      from { transform: translate(0, 0); }
-      to { transform: translate(40px, 40px); }
-    }
-
-    .container {
-      text-align: center;
-      padding: 2rem;
-      max-width: 640px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .icon {
-      font-size: 4.5rem;
-      margin-bottom: 1.5rem;
-      display: inline-block;
-      animation: float 3s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-12px); }
-    }
-
-    h1 {
-      font-size: 2.75rem;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-      margin-bottom: 0.75rem;
-      background: linear-gradient(90deg, #38bdf8, #818cf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .tagline {
-      font-size: 1.25rem;
-      color: #94a3b8;
-      margin-bottom: 2rem;
-      font-weight: 400;
-    }
-
-    .message {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 16px;
-      padding: 1.75rem 2rem;
-      backdrop-filter: blur(10px);
-      margin-bottom: 2rem;
-    }
-
-    .message p {
-      font-size: 1.1rem;
-      line-height: 1.6;
-      color: #cbd5e1;
-    }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(56, 189, 248, 0.15);
-      color: #38bdf8;
-      padding: 0.5rem 1.25rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 500;
-      letter-spacing: 0.3px;
-    }
-
-    .status::before {
-      content: '';
-      width: 8px;
-      height: 8px;
-      background: #38bdf8;
-      border-radius: 50%;
-      animation: pulse 1.5s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.85); }
-    }
-
-    footer {
-      margin-top: 3rem;
-      font-size: 0.85rem;
-      color: #64748b;
-    }
-
-    @media (max-width: 480px) {
-      h1 { font-size: 2rem; }
-      .tagline { font-size: 1.05rem; }
-      .message { padding: 1.25rem; }
-    }
-  </style>
+  <title>Eagle Home Tutors | Home &amp; Online Tutors for Your Child</title>
+  <meta name="description" content="Eagle Home Tutors helps parents find suitable home and online tutors for different classes, subjects, and educational boards. Contact us on WhatsApp to get started.">
+  <link rel="canonical" href="https://pakhometutor.github.io/eaglehometutors/">
+  <meta property="og:title" content="Eagle Home Tutors | Home &amp; Online Tutors">
+  <meta property="og:description" content="Personalized home and online tuition. Find the right tutor for your child through WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pakhometutor.github.io/eaglehometutors/">
+  <meta property="og:image" content="https://pakhometutor.github.io/eaglehometutors/Images/logo.png">
+  <meta name="theme-color" content="#142B4A">
+  <link rel="icon" type="image/png" href="Images/fav.png">
+  <link rel="apple-touch-icon" href="Images/fav.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <div class="icon">🛠️</div>
-    <h1>Eagle Home Tutors</h1>
-    <p class="tagline">Quality learning, delivered to your home</p>
+  <div id="site-header"></div>
 
-    <div class="message">
-      <p>
-        Our website is currently under construction.<br>
-        We're working hard to bring you something amazing.
-      </p>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Find the Right Home Tutor for Your Child</h1>
+        <p>Personalized home and online tuition with experienced tutors who help students build confidence, strengthen understanding, and achieve better academic results.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20a%20tutor." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Find a Tutor on WhatsApp</a>
+          <a href="#services" class="btn btn-outline-light">Explore Our Services</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="Images/91.webp" alt="Student learning with a tutor at home" width="600" height="450" loading="eager">
+      </div>
     </div>
+  </section>
 
-    <div class="status">Coming Soon</div>
+  <!-- Introduction -->
+  <section class="section">
+    <div class="container two-col">
+      <div>
+        <img src="Images/60.webp" alt="Tutor guiding a student through studies" width="520" height="380" loading="lazy">
+      </div>
+      <div class="content">
+        <h2>Helping Students Learn with Confidence</h2>
+        <p>Eagle Home Tutors helps parents find suitable tutors according to each student's unique situation. We listen to your requirements and connect you with tutoring options that fit your child's needs.</p>
+        <ul>
+          <li>Student class and academic level</li>
+          <li>Subject requirements</li>
+          <li>Educational board or curriculum</li>
+          <li>Learning needs and preferences</li>
+          <li>Home tuition or online tuition preference</li>
+        </ul>
+        <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20am%20looking%20for%20a%20home%20tutor%20for%20my%20child.%20Please%20guide%20me." class="btn btn-primary" target="_blank" rel="noopener noreferrer">Share Your Requirements</a>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-      &copy; 2026 Eagle Home Tutors. All rights reserved.
-    </footer>
-  </div>
+  <!-- Services -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <h2 class="section-title">Our Tutoring Services</h2>
+      <p class="section-subtitle">Whether you prefer lessons at home or online, we help you explore suitable options for different classes and subjects.</p>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🏠</div>
+          <h3>Home Tuition</h3>
+          <p>One-to-one tutoring at your home so students can learn in a familiar environment with focused attention.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20home%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Online Tuition</h3>
+          <p>Flexible live online sessions that fit your schedule, ideal for students who prefer learning from home or abroad.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20online%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📘</div>
+          <h3>Primary School Tuition</h3>
+          <p>Support for foundational subjects that helps younger learners build strong reading, writing, and numeracy skills.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20primary%20school%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📗</div>
+          <h3>Middle School Tuition</h3>
+          <p>Guidance for middle-grade students across core subjects to strengthen understanding and exam readiness.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20middle%20school%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📕</div>
+          <h3>Matriculation Tuition</h3>
+          <p>Focused support for Matric students preparing for board examinations in key subjects.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20Matriculation%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎓</div>
+          <h3>O Level Tuition</h3>
+          <p>Subject-specific tutoring aligned with O Level requirements to support conceptual clarity and exam practice.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20O%20Level%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🏅</div>
+          <h3>A Level Tuition</h3>
+          <p>Advanced support for A Level students aiming for deeper subject mastery and university preparation.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20A%20Level%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📐</div>
+          <h3>Subject-Specific Tuition</h3>
+          <p>Targeted help for individual subjects such as Mathematics, Sciences, Languages, Accounting, and more.</p>
+          <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20need%20subject-specific%20tuition." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">Inquire on WhatsApp</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Subjects We Support</h2>
+      <p class="section-subtitle">Examples of subjects parents commonly inquire about. You can also ask about other subjects and classes.</p>
+      <div class="subjects-grid">
+        <div class="subject-chip">Mathematics</div>
+        <div class="subject-chip">Physics</div>
+        <div class="subject-chip">Chemistry</div>
+        <div class="subject-chip">Biology</div>
+        <div class="subject-chip">English</div>
+        <div class="subject-chip">Urdu</div>
+        <div class="subject-chip">Computer Science</div>
+        <div class="subject-chip">Accounting</div>
+        <div class="subject-chip">Economics</div>
+        <div class="subject-chip">Business Studies</div>
+      </div>
+      <p class="text-center" style="margin-top:1.75rem;color:var(--muted);">Need a different subject or class? <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20would%20like%20to%20inquire%20about%20a%20specific%20subject." style="color:var(--navy);font-weight:600;" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Parents Choose Eagle Home Tutors</h2>
+      <p class="section-subtitle">Practical reasons families reach out when they need tutoring support.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="num">1</div>
+          <h3>Personalized Tutor Matching</h3>
+          <p>We consider the student's class, subjects, board, and preferred mode of learning so the tutoring option is relevant to your needs.</p>
+        </div>
+        <div class="why-card">
+          <div class="num">2</div>
+          <h3>Flexible Home and Online Learning</h3>
+          <p>Choose home tuition for in-person guidance or online sessions that fit busy schedules and different locations.</p>
+        </div>
+        <div class="why-card">
+          <div class="num">3</div>
+          <h3>Subject-Focused Academic Support</h3>
+          <p>Whether it is a single subject or multiple, we help you explore tutoring that targets the areas where your child needs support.</p>
+        </div>
+        <div class="why-card">
+          <div class="num">4</div>
+          <h3>Convenient Communication</h3>
+          <p>Reach us directly on WhatsApp to share requirements, ask questions, and discuss possible tutoring arrangements.</p>
+        </div>
+        <div class="why-card">
+          <div class="num">5</div>
+          <h3>Learning Support for Different Classes and Boards</h3>
+          <p>From primary levels to Matric, O Level, and A Level, we work with a range of classes and educational boards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">A simple process to start exploring tutoring options for your child.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Contact Us</h3>
+          <p>Message Eagle Home Tutors on WhatsApp to begin the conversation.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Share Requirements</h3>
+          <p>Tell us the student's class, subjects, location, and learning preferences.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Find a Suitable Tutor</h3>
+          <p>The agency helps identify a tutoring option that matches your needs.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Discuss Arrangements</h3>
+          <p>Talk through availability, schedule, and tuition details before starting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI & Robotics -->
+  <section class="section ai-section">
+    <div class="container">
+      <h2 class="section-title">Prepare Your Child for the Future with AI &amp; Robotics</h2>
+      <p class="section-subtitle">Alongside strong academics, technology skills open doors to innovation and creative problem-solving.</p>
+      <div class="ai-inner">
+        <div class="ai-content">
+          <p>Academic education builds a strong foundation, while technology skills help students explore the world of innovation. Children can develop problem-solving abilities, logical thinking, creativity, and an understanding of emerging technologies through practical learning experiences.</p>
+          <p>Parents interested in AI, coding, robotics, and technology workshops for children can explore programs offered by the AI and Robotics Club.</p>
+          <a href="https://aiandroboticsclub.com/" class="btn btn-gold" target="_blank" rel="noopener noreferrer">Explore AI &amp; Robotics Programs</a>
+        </div>
+        <div class="ai-visual">
+          <div class="icon-large" aria-hidden="true">🤖</div>
+          <h3>AI &amp; Robotics Club</h3>
+          <p>Workshops and programs designed to introduce children to coding, robotics, and artificial intelligence in an engaging way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parent Inquiry CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Looking for a Tutor for Your Child?</h2>
+      <p>Tell us about your child's class, subjects, and learning requirements. Our team will help you explore suitable tutoring options.</p>
+      <a href="https://wa.me/923164356897?text=Hello%20Eagle%20Home%20Tutors%2C%20I%20am%20looking%20for%20a%20home%20tutor%20for%20my%20child.%20Please%20guide%20me." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Contact Us on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Quick answers to common questions from parents.</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            How can I find a home tutor?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">Message us on WhatsApp with your child's class, subjects, location, and preferred schedule. We will help you explore suitable home tutoring options.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            Do you provide online tutors?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">Yes. We can help you find online tutors for students who prefer remote learning or are located outside areas where home visits are practical.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            Which classes do you support?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">We support a range of classes including primary, middle school, Matriculation, O Level, and A Level. Share your child's level when you contact us.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            Can I request a tutor for a specific subject?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">Absolutely. Tell us the subject (or subjects) your child needs help with, and we will look for a suitable tutoring match.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            How do I share my tuition requirements?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">The easiest way is WhatsApp. Include class, subjects, educational board if relevant, preferred mode (home or online), location, and any schedule preferences.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            Do you provide tuition in Qatar?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">We have a Qatar contact number and can discuss available options. Please reach out on WhatsApp or call the Qatar number listed on our Contact page for current availability.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            How can I contact Eagle Home Tutors?
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">The quickest way is WhatsApp at +92 316 4356897. You can also email eagleacademy555@gmail.com or use the phone numbers on our Contact page.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="header.js"></script>
+  <script src="footer.js"></script>
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var item = btn.parentElement;
+        var wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function (el) {
+          el.classList.remove('open');
+        });
+        if (!wasOpen) item.classList.add('open');
+      });
+    });
+  </script>
 </body>
 </html>
