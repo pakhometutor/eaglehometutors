@@ -57,6 +57,28 @@
     </div>
   </section>
 
+  <!-- Stats Counters -->
+  <section class="section stats-section" aria-label="Our impact in numbers">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="stat-number" data-target="1000">0</div>
+          <div class="stat-label">Tutors</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="stat-number" data-target="2000">0</div>
+          <div class="stat-label">Students</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Services -->
   <section class="section section-alt" id="services">
     <div class="container">
@@ -305,6 +327,67 @@
         if (!wasOpen) item.classList.add('open');
       });
     });
+
+    // Animated stats counters (Tutors 0→1000, Students 0→2000)
+    (function () {
+      var duration = 2800;
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function formatNumber(n) {
+        return Math.round(n).toLocaleString('en-US');
+      }
+
+      function animateCounter(el, target) {
+        if (reduced) {
+          el.textContent = formatNumber(target);
+          return;
+        }
+        var start = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var progress = Math.min((ts - start) / duration, 1);
+          // easeOutCubic
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = formatNumber(eased * target);
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = formatNumber(target);
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      var numbers = document.querySelectorAll('.stat-number[data-target]');
+      if (!numbers.length) return;
+
+      var started = false;
+      function startAll() {
+        if (started) return;
+        started = true;
+        numbers.forEach(function (el) {
+          var target = parseInt(el.getAttribute('data-target'), 10) || 0;
+          animateCounter(el, target);
+        });
+      }
+
+      // Start when section enters viewport (or immediately if already visible)
+      if ('IntersectionObserver' in window) {
+        var section = document.querySelector('.stats-section');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              startAll();
+              observer.disconnect();
+            }
+          });
+        }, { threshold: 0.25 });
+        if (section) observer.observe(section);
+        else startAll();
+      } else {
+        startAll();
+      }
+    })();
   </script>
 </body>
 </html>
